@@ -1,0 +1,54 @@
+# Local Python environments and caches
+.venv/
+venv/
+env/
+quantfirm/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+# Credentials and machine-specific overrides
+.env
+.env.*
+!.env.example
+credentials/
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*.token
+config.local.*
+# Raw market data: documentation remains public
+stockno_data/
+/data/**
+!/data/indian-equities/
+!/data/indian-equities/README.md
+**/raw/
+**/historical/
+*.csv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.sqlite*
+*.db
+*.zip
+# Large generated/intermediate artifacts; curated study figures remain allowed
+outputs/
+artifacts/
+cache/
+logs/
+*.log
+*.pkl
+*.pickle
+*.joblib
+# Local tools and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
